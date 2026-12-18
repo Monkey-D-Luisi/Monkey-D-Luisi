@@ -14,10 +14,10 @@ I build APIs and background workers with **C#, ASP.NET Core and PostgreSQL**. My
 
 A model extracts invoice fields from PDFs and images. C# checks the line items, VAT and totals. If the numbers disagree, the document is flagged for review with a specific reason.
 
-[Validation rules](https://github.com/Monkey-D-Luisi/document-processor/blob/main/src/DocumentProcessor.Application/Documents/Analysis/Services/DocumentAnalysisPolicy.cs) · [Regression tests](https://github.com/Monkey-D-Luisi/document-processor/blob/main/tests/DocumentProcessor.Application.Tests/Documents/Analysis/DocumentAnalysisPolicyTests.cs) · [Evaluation on five sample documents](https://github.com/Monkey-D-Luisi/document-processor/blob/main/docs/MODEL-EVALUATION-2026-10-21.md)
+[Invoice rules](https://github.com/Monkey-D-Luisi/document-processor/blob/main/src/DocumentProcessor.Domain/Documents/DocumentFinancialRules.cs) · [Discount and VAT tests](https://github.com/Monkey-D-Luisi/document-processor/blob/main/tests/DocumentProcessor.Domain.Tests/Documents/DocumentFinancialRulesTests.cs) · [Evaluation on five sample documents](https://github.com/Monkey-D-Luisi/document-processor/blob/main/docs/MODEL-EVALUATION-2026-10-21.md)
 
 ### [Smart Inbox Automation](https://github.com/Monkey-D-Luisi/email-automation)
 
 When the same email arrives twice, the API returns the original record. PostgreSQL prevents two workers from claiming it at once. The demo runs locally with synthetic email and a human review step.
 
-[API tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.API.Tests/Messages/MessageEndpointsTests.cs) · [Concurrency and recovery tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.Infrastructure.Tests/Messages/Classification/InboundMessageProcessingPostgresTests.cs)
+[API tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.API.Tests/Messages/MessageEndpointsTests.cs) · [Concurrency and recovery tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.Infrastructure.Tests/Messages/Classification/InboundMessageProcessingPostgresTests.cs) · [Review workflow](https://github.com/Monkey-D-Luisi/email-automation/blob/main/docs/ARCHITECTURE.md#follow-a-review-in-the-browser)
