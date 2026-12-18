@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="226" viewBox="0 0 1120 226" role="img" aria-labelledby="name description">
+  <title id="name">Luis Bahillo</title>
+  <desc id="description">Backend engineering and applied AI</desc>
+  <rect width="1120" height="226" rx="14" fill="#162C37"/>
+  <g stroke-linejoin="miter" fill="none" transform="translate(740 -53) scale(4.2)">
+    <defs><mask id="a" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="80"><path fill="#fff" d="M0 0h80v80H0z"/><path d="m27 49 12 12" stroke="#000" stroke-width="16"/></mask><mask id="b" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="80"><path fill="#fff" d="M0 0h80v80H0z"/><path d="m40 18 14 14" stroke="#000" stroke-width="16"/></mask></defs><path d="M30 8 54 32 30 56 6 32Z" stroke="#39806B" stroke-width="10" stroke-linejoin="miter" mask="url(#a)"/><path d="M50 24 74 48 50 72 26 48Z" stroke="#8363B2" stroke-width="10" stroke-linejoin="miter" mask="url(#b)"/>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="49" y="106" fill="#F8F8F3" font-size="76" font-weight="700" letter-spacing="-3.8">Luis Bahillo</text>
+    <text x="52" y="165" fill="#B7E6C5" font-size="36" font-weight="500" letter-spacing="-1">Backend engineering &amp; applied AI</text>
+  </g>
+</svg>
