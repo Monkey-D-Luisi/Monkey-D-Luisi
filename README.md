@@ -1,41 +1,29 @@
-# Hi, I'm Luis
+<img align="right" src="https://monkeydluisi.com/assets/brand/ribbon-color.svg" alt="" width="68" height="68">
 
-**Software engineer** with deep experience in **.NET microservices** and a growing passion for **autonomous AI development tooling**.
+# Luis Bahillo
 
-### What I do
+**Backend engineer · .NET, distributed systems and AI automation**
 
-By day, I architect and build **distributed systems with .NET** — microservices, event-driven architectures, and cloud-native backends. By night (and sometimes by day too), I build autonomous AI agent teams that ship code on their own.
+I build software for the parts of a workflow where mistakes are expensive. What happens when an invoice doesn’t add up, an email arrives twice, or an assistant is about to act on someone’s behalf?
 
-### Current project
+[Portfolio in Spanish](https://monkeydluisi.com/) · [LinkedIn](https://www.linkedin.com/in/luis-bahillo/) · [contact@monkeydluisi.com](mailto:contact@monkeydluisi.com)
 
-**[vibe-flow](https://github.com/Monkey-D-Luisi/vibe-flow)** — an 8-agent autonomous product team built on [OpenClaw](https://openclaw.ai). It ships ideas from chat to merged PRs through a 10-stage evidence-gated pipeline. 5 extensions, 14 role skills, 35+ registered tools.
+## Two decisions you can trace through the code
 
-### Tech stack
+### [Document Processor](https://github.com/Monkey-D-Luisi/document-processor)
 
-**Backend and systems**
+A model extracts invoice fields from PDFs and images. C# rules check the arithmetic, including VAT and currency precision. A mismatch sends the document to a reviewer. You can follow one example from the failing total to the review flag.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+[Validation rules](https://github.com/Monkey-D-Luisi/document-processor/blob/main/src/DocumentProcessor.Application/Documents/Analysis/Services/DocumentAnalysisPolicy.cs) · [Regression tests](https://github.com/Monkey-D-Luisi/document-processor/blob/main/tests/DocumentProcessor.Application.Tests/Documents/Analysis/DocumentAnalysisPolicyTests.cs) · [Five-document evaluation](https://github.com/Monkey-D-Luisi/document-processor/blob/main/docs/MODEL-EVALUATION-2026-10-21.md)
 
-**AI tooling and open source**
+### [Smart Inbox Automation](https://github.com/Monkey-D-Luisi/email-automation)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+If an integration retries the same email, the API returns the original record. PostgreSQL coordinates workers so two of them can’t claim the same message at once. The local demo uses synthetic mail and lets a reviewer approve a draft without sending it.
 
-**AI models I work with**
+[API tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.API.Tests/Messages/MessageEndpointsTests.cs) · [Worker concurrency tests](https://github.com/Monkey-D-Luisi/email-automation/blob/main/tests/SmartInbox.Infrastructure.Tests/Messages/Classification/InboundMessageProcessingPostgresTests.cs)
 
-![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+## In production
 
-### Connect
+[Converso](https://monkeydluisi.com/proyectos/converso/) powers the assistant on my portfolio. It answers from approved material and asks for confirmation before submitting a project enquiry.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-bahillo/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Monkey-D-Luisi)
-[![Website](https://img.shields.io/badge/vibe--flow-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://monkey-d-luisi.github.io/vibe-flow/)
+To try it, open [**Cuéntame tu proyecto**](https://monkeydluisi.com/) and describe a task you do by hand. You can explore an idea without sharing contact details.
