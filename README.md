@@ -1,12 +1,24 @@
 [![Luis Bahillo — Backend engineering and applied AI](./assets/header.svg)](https://monkeydluisi.com/)
 
-I build APIs and background workers with **C#, ASP.NET Core and PostgreSQL**. My projects use AI to read documents and triage email, with explicit rules for what needs human review.
+I build APIs and background workers with **C#, ASP.NET Core and PostgreSQL**. My work ranges from real-time collaboration on Android to document processing and email triage with human review.
 
 [**Portfolio** · ES](https://monkeydluisi.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/luis-bahillo/) &nbsp; · &nbsp; [contact@monkeydluisi.com](mailto:contact@monkeydluisi.com)
 
-## In production
+## Products in use
 
-**[Converso](https://monkeydluisi.com/proyectos/converso/)** is the assistant on my portfolio. It answers questions from approved project material and asks for confirmation before submitting an enquiry. You can try it in Spanish by choosing [**Cuéntame tu proyecto**](https://monkeydluisi.com/).
+### Convy · Shared shopping lists and tasks
+
+I built Convy for my household and use it every week. If one of us adds milk by voice while the other is at the supermarket, the list updates on both phones in real time.
+
+The Android app uses Kotlin Multiplatform. The ASP.NET Core API checks household permissions and pushes updates through SignalR. A ChatGPT integration can read shared lists and make limited changes with confirmation.
+
+[Convy case study · ES](https://monkeydluisi.com/proyectos/convy/) · [Convy website](https://convyapp.com/) · Controlled release
+
+### Converso · Portfolio assistant
+
+I built Converso to answer questions about my work in Spanish. It draws on approved project material and asks visitors to confirm their details before submitting an enquiry.
+
+[Converso case study · ES](https://monkeydluisi.com/proyectos/converso/) · [Try it under “Cuéntame tu proyecto”](https://monkeydluisi.com/)
 
 ## Open-source projects
 
